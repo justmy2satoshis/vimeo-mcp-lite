@@ -16,16 +16,11 @@ Other Vimeo MCPs return **~18KB per video** even in "minimal" mode. This MCP ret
 ## Installation
 
 ```bash
-npm install -g vimeo-mcp-lite
-```
-
-Or from source:
-
-```bash
 git clone https://github.com/justmy2satoshis/vimeo-mcp-lite.git
 cd vimeo-mcp-lite
 npm install
 npm run build
+npm link   # makes the command vimeo-mcp-lite available
 ```
 
 ## Configuration
